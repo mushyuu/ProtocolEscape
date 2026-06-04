@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Item
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Boundaries
+  - Water
+  - UI
+  - Player
+  - Enemy
+  - HiddenPlayer
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Floor
+    uniqueID: 4273981115
+    locked: 0
+  - name: WalkInFront
+    uniqueID: 3151454367
+    locked: 0
+  - name: Collision
+    uniqueID: 1235153943
+    locked: 0
+  - name: Player
+    uniqueID: 411551193
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 2568490141
+    locked: 0
+  m_RenderingLayers:
+  - Default
